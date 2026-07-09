@@ -71,7 +71,6 @@ customer-churn-eda/
 │
 ├── requirements.txt                    # Python dependencies
 └── README.md                           # Project documentation (this file)
-
 ## 🚀 How to Run
 
 1. **Clone the repository**
