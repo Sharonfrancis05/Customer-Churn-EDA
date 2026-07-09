@@ -56,7 +56,7 @@ Key columns include `gender`, `SeniorCitizen`, `Partner`, `Dependents`, `tenure`
 - **Jupyter Notebook** — analysis environment
 
 ## 📁 Project Structure
-'''text
+```text
 customer-churn-eda/
 │
 ├── data/
@@ -71,7 +71,7 @@ customer-churn-eda/
 │
 ├── requirements.txt                    # Python dependencies
 └── README.md                           # Project documentation (this file)
-'''
+```
 
 ## 🚀 How to Run
 
